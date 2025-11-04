@@ -1,0 +1,41 @@
+div {
+    max-height: 2cm;
+    border-color: red;
+    border-style: solid;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    align-items: center;
+
+}
+a{
+    font-size: 20px;
+}
+
+h1{
+    background-color: aqua;
+    border-style: solid;
+    padding: 10px;
+
+}
+
+h2{
+    background-color: magenta;
+    border-style: solid;
+    padding-left: 90px;
+    padding-right: 90px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+#right{
+    background-color:yellow;
+}
+p{
+    border-style: solid;
+    border-color: yellow;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
